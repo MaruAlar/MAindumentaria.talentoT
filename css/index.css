@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "Lato", sans-serif;
+    font-family: Arial, sans-serif;
 }
 header{
     height: 300px;
@@ -80,7 +80,7 @@ nav ul li a{
 
 .texto{
     margin: 100px 20px;
-    font-size: 30px;
+    font-size: 50px;
     text-align: center;
 }
 
@@ -95,7 +95,7 @@ nav ul li a{
     justify-content: center;
     align-items: center;
     width: 400px;
-    height: 300px;
+    height: 350px;
     margin: 20px;
     padding: 10px;
     border-radius: 20px;
@@ -109,10 +109,32 @@ nav ul li a{
 }
 
 #imagenes-card {
-    height: 100px;
-    width: 100px;
+    height: 150px;
+    width: 150px;
+    border-radius: 20px;
 }
 
+.producto h2{
+    padding: 8px;
+    font-size: 20px;
+}
+.producto p{
+    padding: 10px;
+    font-size: 15px;
+}
+
+.producto button {
+    padding: 10px;
+    font-size: 15px;
+    color: black;
+    background-color:rgb(236, 79, 110) ;
+    border-radius: 10px;
+}
+#precio{
+    padding: 5px;
+    font-weight:bold;
+    font-size: 18px;
+}
 .seccion2{
     display: flex;
     flex-direction: row;
@@ -120,4 +142,288 @@ nav ul li a{
     align-items: center;
     margin: 30px;
 }
+/* CARRITO DE COMPRAS */
 
+#carrito {
+    width: 85%;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: rgba(241, 51, 89, 0.829);
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+#carrito h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #f1efef;
+}
+
+#lista-carrito {
+    margin-bottom: 20px;
+}
+
+/* Productos dentro del carrito */
+
+#lista-carrito p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: white;
+    border-radius: 5px;
+    border-bottom: 1px solid #ddd;
+    color: #ca0450;
+}
+
+/* Botón eliminar */
+
+#lista-carrito button {
+    background-color: #b76e79;
+    color: rgb(43, 238, 4);
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#lista-carrito button:hover {
+    background-color: #914d58;
+}
+
+/* Total de la compra */
+
+#total {
+    text-align: right;
+    font-size: 22px;
+    color: #333;
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+}
+
+/* Botón vaciar carrito */
+
+#vaciar-carrito {
+    display: block;
+    margin-left: auto;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #f1380a;
+    color: rgb(255, 254, 254);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#vaciar-carrito:hover {
+    background-color: #555;
+}
+
+#lista-carrito div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+#lista-carrito p {
+    flex: 1;
+    margin: 0;
+    padding: 5px;
+}
+
+#lista-carrito button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #a70921;
+    color: white;
+    cursor: pointer;
+}
+
+#finalizar-compra {
+    display: block;
+    margin: 15px 0 0 auto;
+    padding: 12px 25px;
+    background-color: #25D366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#finalizar-compra:hover {
+    background-color: #1da851;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    #carrito {
+        width: 90%;
+        padding: 20px 10px;
+        box-sizing: border-box;
+    }
+
+    #carrito h2 {
+        font-size: 22px;
+    }
+
+    #lista-carrito p {
+        font-size: 13px;
+        gap: 10px;
+    }
+
+    #lista-carrito button {
+        padding: 7px;
+        font-size: 12px;
+    }
+
+    #total {
+        font-size: 19px;
+    }
+}
+/*MEDIOS DE CONTACTO*/
+.medios{
+    display: block;
+}
+.texto{
+    margin-top: 80px;
+    font-size: 25px;
+}
+.canales{
+    display: flex;
+    justify-content:space-around;
+    margin: 20px;
+    background-image: url('../imagenes/rayas.avif');
+    height: 200px;
+}
+.canal{
+    display: inline-flex;
+    border-radius: 15px;
+    border: 4px solid black;
+    padding: 30px;
+    justify-content: center;
+    align-items: center;
+    margin-right: 100px;
+    text-decoration: none;
+    color: black;
+    font-weight: 400;
+}
+
+/*FORMULARIO*/
+.descuento p{
+    margin: 80px;
+    text-align: center;
+    padding: 20px;
+    font-size: 30px;
+    color: rgb(236, 79, 110);
+    border-top: 2px solid rgb(129, 127, 127);
+}
+.formulario {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    background: rgb(241, 127, 150);
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-left: 500px;
+}
+
+h2 {
+    text-align: center;
+    color: #f007dc;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    background-color: #610d53;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d81db9;
+}
+
+/*FOOTER*/
+footer {
+    height: auto;
+    margin-top: 50px ;
+    background-color:rgb(236, 79, 110) ;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px 10%;
+    gap: 50px;
+    font-family: Arial, sans-serif;
+}
+
+footer div {
+    flex: 1;
+}
+
+footer h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+/* Diseño responsive para celulares */
+@media (max-width: 600px) {
+    footer {
+        flex-direction: column;
+        padding: 30px 25px;
+        gap: 25px;
+        text-align: center;
+    }
+
+    footer h3 {
+        font-size: 16px;
+    }
+
+    footer p {
+        font-size: 13px;
+    }
+}
